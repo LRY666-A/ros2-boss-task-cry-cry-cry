@@ -1,0 +1,18 @@
+# 巡检点配置
+# 格式：[x, y, theta] theta是到达后的目标朝向（弧度）
+patrol_points:
+  - point: [0.69, -0.31, 0.0]     # 点1
+    action: 'stop'
+    duration: 5.0                  # 停止5秒
+    
+  - point: [0.79, 0.01, 0.0]       # 点2
+    action: 'rotate'
+    duration: 0.0                   # 自转一圈（由代码处理）
+    
+  - point: [1.22, -0.52, 0.0]      # 点3
+    action: 'speed_double'
+    duration: 0.0                   # 速度加倍
+    
+  - point: [0.0, 0.0, 0.0]          # 起点
+    action: 'none'
+    duration: 0.0
